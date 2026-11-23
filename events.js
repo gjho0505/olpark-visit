@@ -1,13 +1,6 @@
 // 올림픽공원 공연/행사 일정(기관 누리집 '일정안내', tools/update_events.py가 매일 자동 갱신)
 window.EVENTS = [
  {
-  "name": "2026-27 로이킴 LIVE TOUR ［R:O:Y］ in SEOUL",
-  "venue": "KSPO DOME",
-  "from": "2026-11-21",
-  "to": "2026-11-22",
-  "time": "2026.11.21.(SAT) 6PM 2026.11.22.(SUN) 5PM"
- },
- {
   "name": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트",
   "venue": "KSPO DOME",
   "from": "2026-11-27",
@@ -64,4 +57,4 @@ window.EVENTS = [
   "time": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-11-22 09:58";
+window.EVENTS_CHECKED = "2026-11-23 10:25";
