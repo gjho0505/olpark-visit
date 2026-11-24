@@ -57,4 +57,4 @@ window.EVENTS = [
   "time": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-11-23 10:25";
+window.EVENTS_CHECKED = "2026-11-24 14:08";
