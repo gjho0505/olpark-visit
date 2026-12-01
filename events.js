@@ -43,6 +43,13 @@ window.EVENTS = [
   "time": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시"
  },
  {
+  "name": "최유리 콘서트 2026 : 머무름 ENCORE",
+  "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
+  "from": "2026-12-12",
+  "to": "2026-12-13",
+  "time": "토 18시 / 일 17시"
+ },
+ {
   "name": "2026 DAY6 Special Concert ‘The Present’",
   "venue": "KSPO DOME",
   "from": "2026-12-18",
@@ -64,4 +71,4 @@ window.EVENTS = [
   "time": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일…"
  }
 ];
-window.EVENTS_CHECKED = "2026-11-30 11:28";
+window.EVENTS_CHECKED = "2026-12-01 18:44";
