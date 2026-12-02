@@ -69,6 +69,20 @@ window.EVENTS = [
   "from": "2026-12-18",
   "to": "2026-12-20",
   "time": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일…"
+ },
+ {
+  "name": "2026 THE BOYZ CONCERT : ZENERATION III",
+  "venue": "KSPO DOME",
+  "from": "2026-12-24",
+  "to": "2026-12-27",
+  "time": "목 오후 7시 30분 / 금 오후 6시 / 토 오후 5시 / 일 오후 4시"
+ },
+ {
+  "name": "2026 박진영 콘서트 〈WET〉",
+  "venue": "올림픽홀",
+  "from": "2026-12-24",
+  "to": "2026-12-26",
+  "time": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-01 18:44";
+window.EVENTS_CHECKED = "2026-12-03 01:35";
