@@ -83,6 +83,13 @@ window.EVENTS = [
   "from": "2026-12-24",
   "to": "2026-12-26",
   "time": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM"
+ },
+ {
+  "name": "2026 CRUSH CONCERT [CRUSH H♥UR]",
+  "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
+  "from": "2026-12-25",
+  "to": "2026-12-27",
+  "time": "금 18시 30분 / 토 18시 / 일 17시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-03 01:35";
+window.EVENTS_CHECKED = "2026-12-04 05:52";
