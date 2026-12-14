@@ -15,27 +15,6 @@ window.EVENTS = [
   ]
  },
  {
-  "name": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-  "venue": "올림픽홀",
-  "from": "2026-12-11",
-  "to": "2026-12-13",
-  "time": "2026년 12월 11일(금) 오후 7시 2026년 12월 12일(토) 오후 5시 2026년 12월 13일(일) 오후 4시"
- },
- {
-  "name": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-  "venue": "KSPO DOME",
-  "from": "2026-12-12",
-  "to": "2026-12-13",
-  "time": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시"
- },
- {
-  "name": "최유리 콘서트 2026 : 머무름 ENCORE",
-  "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
-  "from": "2026-12-12",
-  "to": "2026-12-13",
-  "time": "토 18시 / 일 17시"
- },
- {
   "name": "2026 DAY6 Special Concert ‘The Present’",
   "venue": "KSPO DOME",
   "from": "2026-12-18",
@@ -95,4 +74,4 @@ window.EVENTS = [
   ]
  }
 ];
-window.EVENTS_CHECKED = "2026-12-13 17:59";
+window.EVENTS_CHECKED = "2026-12-14 18:22";
