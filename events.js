@@ -15,27 +15,6 @@ window.EVENTS = [
   ]
  },
  {
-  "name": "2026 DAY6 Special Concert ‘The Present’",
-  "venue": "KSPO DOME",
-  "from": "2026-12-18",
-  "to": "2026-12-20",
-  "time": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)"
- },
- {
-  "name": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-  "venue": "올림픽홀",
-  "from": "2026-12-18",
-  "to": "2026-12-20",
-  "time": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5"
- },
- {
-  "name": "2026 XIA Musical Concert with Orchestra Vol.9",
-  "venue": "티켓링크 라이브 아레나",
-  "from": "2026-12-18",
-  "to": "2026-12-20",
-  "time": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일…"
- },
- {
   "name": "2026 THE BOYZ CONCERT : ZENERATION III",
   "venue": "KSPO DOME",
   "from": "2026-12-24",
@@ -97,4 +76,4 @@ window.EVENTS = [
   ]
  }
 ];
-window.EVENTS_CHECKED = "2026-12-20 08:44";
+window.EVENTS_CHECKED = "2026-12-21 09:13";
