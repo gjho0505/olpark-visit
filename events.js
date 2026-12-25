@@ -74,6 +74,13 @@ window.EVENTS = [
    5,
    6
   ]
+ },
+ {
+  "name": "TAEYEON CONCERT - F.L.Y. in Seoul",
+  "venue": "KSPO DOME",
+  "from": "2027-01-15",
+  "to": "2027-01-17",
+  "time": "금 오후 7시 / 토, 일 오후 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-24 10:10";
+window.EVENTS_CHECKED = "2026-12-25 10:05";
