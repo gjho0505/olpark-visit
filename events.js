@@ -81,6 +81,13 @@ window.EVENTS = [
   "from": "2027-01-15",
   "to": "2027-01-17",
   "time": "금 오후 7시 / 토, 일 오후 5시"
+ },
+ {
+  "name": "HYUKOH [33] TOUR - SEOUL",
+  "venue": "올림픽홀",
+  "from": "2027-01-16",
+  "to": "2027-01-17",
+  "time": "토 오후 6시 / 일 오후 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-25 10:05";
+window.EVENTS_CHECKED = "2026-12-26 09:56";
