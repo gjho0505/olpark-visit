@@ -15,20 +15,6 @@ window.EVENTS = [
   ]
  },
  {
-  "name": "2026 THE BOYZ CONCERT : ZENERATION III",
-  "venue": "KSPO DOME",
-  "from": "2026-12-24",
-  "to": "2026-12-27",
-  "time": "목 오후 7시 30분 / 금 오후 6시 / 토 오후 5시 / 일 오후 4시"
- },
- {
-  "name": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-  "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
-  "from": "2026-12-25",
-  "to": "2026-12-27",
-  "time": "금 18시 30분 / 토 18시 / 일 17시"
- },
- {
   "name": "2026 성시경 연말 콘서트 〈성시경〉",
   "venue": "KSPO DOME",
   "from": "2026-12-31",
@@ -83,4 +69,4 @@ window.EVENTS = [
   "time": "토 오후 6시 / 일 오후 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-27 09:23";
+window.EVENTS_CHECKED = "2026-12-28 09:37";
