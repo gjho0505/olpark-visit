@@ -69,4 +69,4 @@ window.EVENTS = [
   "time": "토 오후 6시 / 일 오후 5시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-30 10:46";
+window.EVENTS_CHECKED = "2026-12-31 10:30";
