@@ -67,6 +67,13 @@ window.EVENTS = [
   "from": "2027-01-16",
   "to": "2027-01-17",
   "time": "토 오후 6시 / 일 오후 5시"
+ },
+ {
+  "name": "2027 에픽하이 콘서트",
+  "venue": "KSPO DOME",
+  "from": "2027-01-22",
+  "to": "2027-01-24",
+  "time": "금 오후 8시 / 토 오후 6시 / 일 오후 4시"
  }
 ];
-window.EVENTS_CHECKED = "2026-12-31 10:30";
+window.EVENTS_CHECKED = "2027-01-01 10:48";
