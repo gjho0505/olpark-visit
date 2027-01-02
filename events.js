@@ -76,4 +76,4 @@ window.EVENTS = [
   "time": "금 오후 8시 / 토 오후 6시 / 일 오후 4시"
  }
 ];
-window.EVENTS_CHECKED = "2027-01-01 10:48";
+window.EVENTS_CHECKED = "2027-01-02 10:49";
